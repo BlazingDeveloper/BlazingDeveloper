@@ -12,12 +12,12 @@ Hi, I'm Saarthak, a developer in Bengaluru. I like the part of software people r
 `Node.js` `Express` `Solidity` `ethers` `Chrome extension`
 
 ### [OpenSchema](https://github.com/BlazingDeveloper/OpenSchema)
-**Generates realistic synthetic datasets, so teams can work without exposing real user data.** You describe the data in a JSON schema, and the same seed always gives the same result. *Team project; I worked on the frontend.*
+**Generates realistic synthetic datasets, so teams can work without exposing real user data.** You describe the data in a JSON schema, and the same seed always gives the same result. Use it from a web app, an API or the command line. *Team project; I worked on the frontend.*
 
 `React` `Tailwind CSS` `Python` `FastAPI`
 
 ### [CrowdFix](https://github.com/BlazingDeveloper/Crowd_Fix)
-**Lets citizens report civic problems publicly and follow them until they are resolved.** Reports and reward points are recorded by a smart contract on Aptos. *Team project.*
+**Lets citizens report civic problems publicly and follow them until they are resolved.** Reports and reward points are recorded by a smart contract on Aptos, and a demo mode runs without a wallet. *Team project.*
 
 `Next.js` `TypeScript` `Move` `Aptos`
 
@@ -32,4 +32,4 @@ Hi, I'm Saarthak, a developer in Bengaluru. I like the part of software people r
 
 ## Working on now
 
-Making ChainGuardian more reliable, with automated tests, clearer results when a check can't run, and support for signature-based approvals.
+Teaching ChainGuardian to catch risky signature-based approvals, a common way wallets get drained.
