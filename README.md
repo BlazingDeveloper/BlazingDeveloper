@@ -11,8 +11,8 @@ Hi, I'm Saarthak, a developer in Bengaluru. I like the part of software people r
 
 `Node.js` `Express` `Solidity` `ethers` `Chrome extension`
 
-### [OpenSchema](https://github.com/BlazingDeveloper/OpenSchema)
-**Generates realistic synthetic datasets, so teams can work without exposing real user data.** You describe the data in a JSON schema, and the same seed always gives the same result. Use it from a web app, an API or the command line. *Team project; I worked on the frontend.*
+### [OpenSchema](https://github.com/BlazingDeveloper/Open.Schema)
+**Generates realistic synthetic datasets, so teams can work without exposing real user data.** You describe the data in a JSON schema, and the same seed always gives the same result. Use it from a web app, an API or the command line. *Started as a team project; I now develop it independently.*
 
 `React` `Tailwind CSS` `Python` `FastAPI`
 
